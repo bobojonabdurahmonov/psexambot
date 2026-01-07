@@ -10,7 +10,7 @@ keyboard = InlineKeyboardMarkup(
     inline_keyboard=[
         [InlineKeyboardButton(
             text="PS EXAM",
-            web_app=WebAppInfo(url="https://bobojonabdurahmonov.github.io/psexam/")
+            web_app=WebAppInfo(url="https://psexam.vercel.app")
         )]
     ]
 )
